@@ -1,0 +1,22 @@
+h1{
+    text-align: left;
+}
+body {
+    /* 1. Set the image path */
+    background-image: url('images/Portfolio-Illustration-Background-Graphics-5120428-1.png'); 
+    
+    /* 2. Prevent the image from tiling/repeating */
+    background-repeat: no-repeat;
+    
+    /* 3. Scale the image to cover the entire container (the viewport) */
+    background-size: cover;
+    
+    /* 4. Center the image horizontally and vertically */
+    background-position: center center;
+    
+    /* 5. Keep the image fixed in place, creating a parallax effect on scroll */
+    background-attachment: fixed;
+    
+    /* Optional: Fallback color */
+    background-color: #000; 
+}
